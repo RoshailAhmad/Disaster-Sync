@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\disaster-mis-backend",
+    "\\disaster-mis-backend\\config",
+    "\\disaster-mis-backend\\controllers",
+    "\\disaster-mis-backend\\middleware",
+    "\\disaster-mis-backend\\routes",
+    "\\disaster-mis-backend\\utils"
+  ],
+  "SelectedNode": "\\disaster-mis-backend\\config\\db.js",
+  "PreviewInSolutionExplorer": false
+}
