@@ -1,3 +1,19 @@
-node_modules/
-.env
+# Visual Studio
+.vs/
+
+# Node.js
+disaster-mis-backend/node_modules/
+
+# Environment variables
+disaster-mis-backend/.env
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
 *.log
+
+# OS
+Thumbs.db
+.DS_Store
