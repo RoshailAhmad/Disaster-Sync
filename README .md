@@ -355,6 +355,3 @@ Disaster-Sync/
 
 ---
 
-## 👤 Author
-
-**Roshail Ahmad**, BS Software Engineering, FAST NUCES Islamabad
